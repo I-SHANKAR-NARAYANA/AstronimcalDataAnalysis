@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.jupyter/
+*.fits
+*.csv
+results/*.png
+results/*.jpg
+.DS_Store
